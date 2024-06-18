@@ -17,6 +17,12 @@ Initial database configuration is simple. Go to the [Google Firebase console](ht
   "auth0UserId": "YOUR_AUTH0_USER_ID_FROM_AUTH0_CONFIGURATION_INSTRUCTIONS",
   ```
 3. Save the document.
+
+## Service account configuration
+1. Navigate to ```Service Accounts``` tab in ```Project Settings``` in your Firebase project.
+2. Under ```Firebase Admin SDK``` click ```Generate new private key```.
+3. Copy the downloaded file into your GitHub repository and save it as ```firebase.json``` in ```/netlify/functions/```.
+4. Save the file and commit the changes to GitHub.
 ---
 ## Other database configuration
 Serverless functions in OpenNWTB will create two additional collections upon first usage by any user: ```athenaeum_data``` and ```athenaeum_roster```. These are required for Athenaeum and Bookmark. The first stores all of the records, the second tracks the databases themselves. Athenaeum IDs are stored in ```athenaeum_roster``` and in ```accountDetail.DOC_ID.athenaea[]```
