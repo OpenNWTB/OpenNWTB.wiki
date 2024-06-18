@@ -14,7 +14,7 @@ Initial database configuration is simple. Go to the [Google Firebase console](ht
   ],
   "accountNumber (string)": "ANY_16-CHARACTER_INTEGER",
   "athenaea (array)": [],
-  "auth0UserId": "COPY_FROM_USER_IN_AUTH0_CONSOLE",
+  "auth0UserId": "YOUR_AUTH0_USER_ID_FROM_AUTH0_CONFIGURATION_INSTRUCTIONS",
   ```
 3. Save the document.
 ---
