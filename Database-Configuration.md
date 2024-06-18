@@ -1,8 +1,8 @@
 ## Initial Setup
 Initial database configuration is simple. Go to the [Google Firebase console](https://console.firebase.google.com) and access Cloud Firestore from within your Project. *These instructions will complete the configuration necessary to initialize your OpenNWTB instance. You will create a system administrator user in the process.*
    
-1. Create a new **collection** with a collectionID of ```accountDetail```
-2. Create a new **document** in the collection with the following fields and values: *The document ID should be using Auto-ID.*
+1. Create a new ```collection``` with a ```collection ID``` of ```accountDetail```
+2. Create a new ```document``` with an automatic ```document ID``` in the ```accountDetail``` collection. Within it, create the following fields. Create each field with the relevant key, data type and value as indicated below. 
   ```json
   "accountClass (string)": "SYSOP",
   "accountHolderName (array)": [
