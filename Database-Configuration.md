@@ -1,3 +1,4 @@
+
 It is important you complete this step **__before__** initial deployment, but **after** you configure Auth0 in your instance of OpenNWTB.
 ---
 Initial database configuration is simple. Go to the [Google Firebase console](https://console.firebase.google.com) and access Cloud Firestore from within your Project. 
