@@ -1,4 +1,5 @@
 ## Initial Setup
+***Complete this step __before__ deploying, but after Auth0 is configured in the management console and in your repository.***
 Initial database configuration is simple. Go to the [Google Firebase console](https://console.firebase.google.com) and access Cloud Firestore from within your Project. *These instructions will complete the configuration necessary to initialize your OpenNWTB instance. You will create a system administrator user in the process.*
    
 1. Create a new ```collection``` with a ```collection ID``` of ```accountDetail```
