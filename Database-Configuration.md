@@ -21,7 +21,7 @@ Initial database configuration is simple. Go to the [Google Firebase console](ht
 ## Service account configuration
 1. Navigate to ```Service Accounts``` tab in ```Project Settings``` in your Firebase project.
 2. Under ```Firebase Admin SDK``` click ```Generate new private key```.
-3. Copy the downloaded file into your GitHub repository and save it as ```firebase.json``` in ```/netlify/functions/```.
+3. Copy the downloaded file into your GitHub repository and save it as ```firebase.json``` in ```/netlify/functions/```. *Ensure the file name is as shown here or serverless will not work.*
 4. Save the file and commit the changes to GitHub.
 ---
 ## Other database configuration
