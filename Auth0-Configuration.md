@@ -2,7 +2,7 @@
 OpenNWTB uses Auth0 to facilitate authentication and enable support for FIDO Alliance-compliant passkeys. Configuration and connection with OpenNWTB is simple, and limited to inputting text strings into pre-existing code. These instructions will create this connection.
 
 ## Configure your Application
-1. Register for a free subscription to [Auth0](https://auth0.com) and configure your ```Tenant.```
+1. Register for a free subscription to [Auth0](https://auth0.com) and configure your ```Tenant```.
 2. Create a new Single-Page Web Application [following these guidelines](https://auth0.com/docs/get-started/auth0-overview/create-applications/single-page-web-apps).
 3. After creation, navigate to the ```Settings``` tab your Application.
 4. Copy and save the following strings from the ```Basic Information``` section. *You'll need them in a moment.*
