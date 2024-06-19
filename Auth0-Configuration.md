@@ -11,9 +11,9 @@ OpenNWTB uses Auth0 to facilitate authentication and enable support for FIDO All
 5. In ```Application Properties```, add the link to the OpenNWTB logo so it will display on the log in page.
 *By default, the logo is stored at ```https://[YOUR_DOMAIN]/public/img/opennwtb_logo_black.png```*
 6. In ```Application URIs```, configure the following URLs. **Ensure you include a trailing slash, or authentication will not work.**:
-* ```Allowed Callback URLs```: ```https://[YOUR_DOMAIN]/```
-* ```Allowed Logout URLs```: ```https://[YOUR_DOMAIN]/```
-* ```Allowed Web Origins```: ```https://[YOUR_DOMAIN]/```
+* Allowed Callback URLs: ```https://[YOUR_DOMAIN]/```
+* Allowed Logout URLs: ```https://[YOUR_DOMAIN]/```
+* Allowed Web Origins: ```https://[YOUR_DOMAIN]/```
 7. Leave all other settings as their default.
 8. Save changes.
 
