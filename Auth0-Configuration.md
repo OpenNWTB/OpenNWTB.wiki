@@ -27,6 +27,7 @@ OpenNWTB uses Auth0 to facilitate authentication and enable support for FIDO All
 2. On line 8 of the file, paste your Auth0 domain from earlier.
 3. On line 9 of the file, paste your Auth0 client ID from earlier.
 ```javascript
+// auth-module.js
 // [...]
 export const initAuth0 = async () => {
   try {
